@@ -1,3 +1,16 @@
+#  Hi 👋, I'm Fida Hussain
+**Software Engineering Student | Python & C/C++ Learner | System Logic & Backend**
+
+Email Me 👉 ✉️ **itzberlin18@gmail.com** For Collaboration, Coding Projects, or Anything Else. 😊
+
+- 🔭 **I’m currently working on:** Operating Systems (OS) Labs — currently at process creation, moving next into CPU scheduling algorithms (FCFS and others)
+- 🌱 **I’m currently learning:** Operating Systems (OS) step by step, along with C/C++, Python, and core data structures
+- 👯 **I’m looking to collaborate on:** OS lab practice, C/C++ and Python coding tasks, and beginner-to-intermediate backend/database projects
+- 🤔 **I’m looking for help with:** Understanding scheduling algorithms, debugging OS/C/C++ lab code, and building strong problem-solving logic
+- 💬 **Ask me about:** OS Labs (up to process creation), C/C++, Python, and coding logic
+- 📫 **How to reach me:** itzberlin18@gmail.com
+- 😄 **Pronouns:** He/Him
+- ⚡ **Fun fact:** I use AI to move faster, but the real thrill is writing the code myself and figuring out how the logic works under the hood
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/fida.mengal.1650) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/fida-hussain-2282663b0) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:itzberlin18@gmail.com) 
@@ -14,10 +27,9 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=fh-baloch-se&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
 
 ---
-[![](https://komarev.com/ghpvc/?username=fh-baloch-se&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
